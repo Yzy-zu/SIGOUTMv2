@@ -1,18 +1,31 @@
-APP SIGO UTM ✅
--Jetpack Compose con Material 3 ✅
--La app conecta con API real ✅
--Autenticación (Login) con datos reales ✅
--El botón "Salir" regresa al login ✅
--Usamos Retrofit para hacer el POST al servidor ✅
--Operación Offline (Persistencia Local) ✅
--Si el dispositivo NO tiene conexión a Internet lo muestra ✅
-By:
-    Rodriguez Alanis Emmanuel
-    Bautista Paniagua Fernando
-    Guzman Salto Adrian
-    Leal Rangel Jose Julian
-    Villeda Gutierrez Axel Jesus                                  
-    CopyRight © 2025                                              
+##################################################################
+#                                                                #
+#                      APP SIGO UTM                              #
+#                                                                #
+##################################################################
+#                                                                #
+#     CARACTERISTICAS IMPLEMENTADAS:                             #
+#                                                                #
+#  - Jetpack Compose con Material 3 ........................ [✅] #
+#  - Conexión con API Real (Retrofit POST) ................. [✅] #
+#  - Autenticación (Login) con datos reales ................ [✅] #
+#  - Gestión de Sesión (Botón Salir regresa al login) ...... [✅] #
+#  - Operación Offline (Persistencia Local con Room) ....... [✅] #
+#  - Manejo de Errores (Muestra si no hay Internet) ........ [✅] #
+#                                                                #
+##################################################################
+#                                                                #
+#  👥 DESARROLLADORES:                                           #
+#                                                                #
+#     > Rodriguez Alanis Emmanuel                                #
+#     > Bautista Paniagua Fernando                               #
+#     > Guzman Salto Adrian                                      #
+#     > Leal Rangel Jose Julian                                  #
+#     > Villeda Gutierrez Axel Jesus                             #
+#                                                                #
+#                   CopyRight © 2025                             #
+#                                                                #
+##################################################################                                     
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡤⠶⠚⠉⢉⣩⠽⠟⠛⠛⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠞⠉⠀⢀⣠⠞⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -47,4 +60,3 @@ By:
 ⠀⠀⣾⠃⠀⠀⠀⠀⠀⢀⡼⣄⠀⠀⠀⠀⠀⠑⣽⣆⠀⠑⢝⡍⠒⠬⢧⣀⡠⠊⠀⠸⡀⠀⢹⡇⡎⠀⡿⢸⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⡼⠁⠀⠀⠀⠀⠀⠀⢀⠻⣺⣧⠀⠀⠀⠰⢢⠈⢪⡷⡀⠀⠙⡄⠀⠀⠱⡄⠀⠀⠀⢧⠀⢸⡻⠀⢠⡇⣾⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⢰⠇⠀⠀⠀⠀⠀⠀⠀⢸⠀⡏⣿⠀⠀⠀⠀⢣⢇⠀⠑⣄⠀⠀⠸⡄⠀⠀⠘⡄⠀⠀⠸⡀⢸⠁⠀⡾⢰⡏⢳⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-########################################################################
